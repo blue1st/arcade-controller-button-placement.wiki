@@ -1,5 +1,7 @@
 # プロ選手のボタンレイアウト集
 
+[情報募集中](https://github.com/blue1st/arcade-controller-button-placement/issues/1)
+
 |選手(敬称略)<br>機種|レイアウト<br>情報元|
 |:--------------------------|:--------------------------------------------------------------------------:|
 |ACQUA<br>PWS|[<img width="600" src="https://github.com/user-attachments/assets/1de59e75-c290-4c3f-b2fb-ec04d242e78c" />](https://blue1st.github.io/arcade-controller-button-placement/?data=NobwRAlgJmBcCMAaMAPO8BsAGZBPdWOYANgIYBGApsXGIAmEYyUEpAtpQC6UBOcATABYAvonDR%2ByNLD58i%2BBIWRkqNWGEDJhIzDM2nHv2GjIMWAGZJ%2FAOxz0fAKxKK1WoCTCLTvZde0w2JMCLM0UweT4ATiJlZzVARMJ3Fk99IJE%2FOAdUOFMBGwR7RxVaABkABXjdLwMU4zgMQNMIvAJIp1UwAFlSpgS9b0Eq8VhLQIEBdPl4YKjWgAlO7W6Kn36TAA5Au2DxyZbaABEASTLE3t9q2DC67MaEFfSpooBpI57KowGJuoaQ9Gx86Panl1ykk%2Bm8TPAkBlYCMxj9mgU1NNAfNgSdlrZ1ps4X9WoAYFUAQmaAHqNAOoMz0WoNSCHMUNMplhg3h%2FzJINO7wCNN%2B32knPual2cw8LyWAF0gA%3D%3D)<br>[Youtube: 【スト6、SF6】各デバイスのおすすめボタン配置を紹介](https://www.youtube.com/watch?v=yqEM1DSABwY)|
